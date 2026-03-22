@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shirakawa Village in Japan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background: #BFEFFF;
+        }
+
+        header {
+            background:ghostwhite;
+            color: orchid;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            margin: auto;
+        }
+
+        nav h1 {
+            font-size: 24px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: rosybrown;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: hotpink;
+        }
+
+        .hero {
+            background: url('https://cdn.pixabay.com/photo/2024/02/28/16/51/mountain-8602437_1280.jpg') no-repeat center/cover;
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(221, 55, 97);
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            background: rgb(212, 211, 212);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 50px 10%;
+            background: palegoldenrod;
+            margin-bottom: 10px;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            color: rgb(158, 13, 153);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: palevioletred;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #2b82da;
+            color:lawngreen;
+            text-align: center;
+            padding: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background:plum;
+            border: none;
+            color: rgb(115, 6, 127);
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: palegreen;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h1>Shirakawa Village</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#attractions">Attractions</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <h2>Welcome to Shirakawa Village in Japan</h2>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Shirakawa Village</h2>
+    <p>
+        Shirakawa Village is a historic mountain village in Gifu Prefecture, Japan.
+        It is famous for its traditional Gassho-zukuri farmhouses and is recognized
+        as a UNESCO World Heritage Site. The village is especially beautiful during winter.
+    </p>
+</section>
+
+<!-- ATTRACTIONS -->
+<section id="attractions">
+    <h2>Main Attractions</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="Ogimachi Village.jpg">
+            <h3>Ogimachi Village</h3>
+            <p>The largest and most famous area of Shirakawa-go.</p>
+            <a href="http://127.0.0.1:5500/project/OgimachiVillage.html#about"> more info</a>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2024/12/31/23/46/bridge-9302956_1280.jpg">
+            <h3>Deai Bridge</h3>
+            <p>Best panoramic view of the village.</p>
+            <a href="http://127.0.0.1:5500/project/DeaiBridge.html"> more info</a>
+        </div>
+
+        <div class="card">
+            <img src="Shirakawa-go Gassho-zukuri Minkaen.jpg">
+            <h3>Shirakawa-go Gassho-zukuri Minkaen Gallery</h3>
+            <p>A preserved traditional Gassho-style farmhouse.</p>
+            <a href="http://127.0.0.1:5500/project/Shirakawa-goGassho-zukuriMinkaen.html"> more info</a>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="gallery.jpg">
+        </div>
+        <div class="card">
+            <img src="gallery2.jpg">
+        </div>
+        <div class="card">
+            <img src="gallery3.jpg">
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact / Plan Visit</h2>
+    <p>Click the button to plan your trip.</p>
+    <button onclick="planTrip()">Plan My Visit</button>
+</section>
+
+<footer>
+    <p>© 2026 Shirakawa Village Tourism</p>
+</footer>
+
+<script>
+function planTrip() {
+    alert("Welcome! Your Shirakawa trip planning has started.");
+}
+</script>
+
+</body>
+</html>

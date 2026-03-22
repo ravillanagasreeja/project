@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deai Bridge - Shirakawa-go</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:olive ;
+        color:darkgoldenrod;
+    }
+    img{
+        width: 200px;
+        height: 200px;
+    }
+    header{
+        background:#ed6673;
+        color:green;
+        text-align:center;
+        padding:25px;
+    }
+
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:40px auto;
+    }
+
+    .hero-img{
+        display:block;
+    margin:20px auto;   /* centers horizontally */
+    width:50%;
+    max-height:350px;
+    object-fit:cover;
+    border-radius:14px;    
+    box-shadow:0 6px 18px rgba(230, 50, 50, 0.2);
+    }
+
+    h2{
+        color:royalblue;
+        margin-top:25px;
+    }
+
+    .info-box{
+        background:rgb(247, 248, 182);
+        padding:25px;
+        border-radius:12px;
+        box-shadow:0 4px 12px rgba(50, 40, 40, 0.1);
+        margin-top:25px;
+    }
+
+    .features{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:20px;
+        margin-top:20px;
+    }
+
+    .card{
+        background:#670a53;
+        padding:18px;
+        border-radius:10px;
+        text-align:center;
+        box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    footer{
+        background:#ed6673;
+        color:green;
+        text-align:center;
+        padding:15px;
+        margin-top:40px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Deai Bridge</h1>
+    <p>Gateway to Ogimachi Village, Shirakawa-go</p>
+</header>
+
+<div class="container">
+
+    <img class="hero-img"
+         src="Deai Bridge.jpg"
+         alt="Deai Bridge Shirakawa-go">
+
+    <div class="info-box">
+        <h2>About Deai Bridge</h2>
+        <p>
+            Deai Bridge is the main pedestrian suspension bridge that connects
+            visitors to the historic Ogimachi village in Shirakawa-go, Japan.
+            The bridge offers beautiful views of the Sho River and serves as
+            the primary entrance to the UNESCO heritage village.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>Why It Is Famous</h2>
+
+        <div class="features">
+            <div class="card">
+                <h3>Photo Spot</h3>
+                <p>One of the most photographed places in Shirakawa-go.</p>
+                <img src="deai-bridge photo spot.jpg" alt="photo">
+            </div>
+
+            <div class="card">
+                <h3>Scenic Walk</h3>
+                <p>Beautiful pedestrian suspension bridge experience.</p>
+                <img src="scenic walk deai bridge.webp" alt="photo">
+            </div>
+
+            <div class="card">
+                <h3>Winter Beauty</h3>
+                <p>Looks magical when covered with snow.</p>
+                <img src="deai bridge winter beauty.jpg" alt="photo">
+            </div>
+
+            <div class="card">
+                <h3>Village Entry</h3>
+                <p>Main gateway to Ogimachi historic village.</p>
+                <img src="deai bridge village entry.webp" alt="photo">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Shirakawa-go Tourism</p>
+</footer>
+
+</body>
+</html>

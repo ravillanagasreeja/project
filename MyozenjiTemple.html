@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myozenji Temple - Shirakawa-go</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:#f4f7fb;
+        color:#333;
+    }
+
+    header{
+        background:#2c3e50;
+        color:white;
+        text-align:center;
+        padding:25px;
+    }
+
+    .container{
+        width:90%;
+        max-width:1100px;
+        margin:40px auto;
+    }
+
+    .hero-img{
+        width:100%;
+        max-height:450px;
+        object-fit:cover;
+        border-radius:14px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.2);
+    }
+
+    h2{
+        color:#2c3e50;
+        margin-top:25px;
+    }
+
+    .info-box{
+        background:white;
+        padding:25px;
+        border-radius:12px;
+        box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        margin-top:25px;
+    }
+
+    .features{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:20px;
+        margin-top:20px;
+    }
+
+    .card{
+        background:#fafafa;
+        padding:18px;
+        border-radius:10px;
+        text-align:center;
+        box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .gallery{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:20px;
+        margin-top:20px;
+    }
+
+    .gallery img{
+        width:100%;
+        height:170px;
+        object-fit:cover;
+        border-radius:10px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    footer{
+        background:#2c3e50;
+        color:white;
+        text-align:center;
+        padding:15px;
+        margin-top:40px;
+    }
+      iframe{
+        width:100%;
+        height:300px;
+        border:0;
+        border-radius:10px;
+        margin-top:15px;
+    }
+
+    .map-btn{
+        display:inline-block;
+        margin-top:15px;
+        padding:10px 20px;
+        background:#2c3e50;
+        color:white;
+        text-decoration:none;
+        border-radius:20px;
+    }
+    
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Myozenji Temple</h1>
+    <p>Historic Gassho-style Temple in Shirakawa-go</p>
+</header>
+
+<div class="container">
+
+    <img class="hero-img"
+         src="https://cdn.pixabay.com/photo/2016/11/19/21/29/temple-1841296_1280.jpg"
+         alt="Myozenji Temple Shirakawa-go">
+
+    <div class="info-box">
+        <h2>About Myozenji Temple</h2>
+        <p>
+            Myozenji Temple is one of the most unique religious sites in
+            Shirakawa-go. Built in traditional gassho-zukuri style, the temple
+            features a rare thatched roof similar to the famous farmhouses of
+            the region. It belongs to the Jodo Shinshu sect of Buddhism.
+        </p>
+    </div>
+
+    <div class="info-box">
+        <h2>Why It Is Famous</h2>
+
+        <div class="features">
+            <div class="card">
+                <h3>Gassho Roof</h3>
+                <p>Rare temple with traditional thatched architecture.</p>
+            </div>
+
+            <div class="card">
+                <h3>Historic Site</h3>
+                <p>Important cultural heritage of Shirakawa-go.</p>
+            </div>
+
+            <div class="card">
+                <h3>Peaceful Garden</h3>
+                <p>Quiet spiritual atmosphere for visitors.</p>
+            </div>
+
+            <div class="card">
+                <h3>Photo Spot</h3>
+                <p>Beautiful in all seasons, especially winter.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h2>Photo Gallery</h2>
+        <div class="gallery">
+            <img src="https://cdn.pixabay.com/photo/2022/01/24/13/51/temple-6963458_1280.jpg" alt="Gassho Roof">
+            <img src="https://cdn.pixabay.com/photo/2025/01/20/20/11/shrine-9348003_1280.jpg" alt="Historic Site">
+            <img src="https://cdn.pixabay.com/photo/2015/09/20/18/34/zen-948608_1280.jpg" alt="Peaceful Garden">
+            <img src="https://cdn.pixabay.com/photo/2020/06/30/11/50/asia-5356136_1280.jpg" alt="Photo Spot">
+        </div>
+    </div>
+
+</div>
+<div class="info-box">
+        <h2>Temple Location</h2>
+
+        <div class="card">
+
+            <h3>Myozenji Temple Map</h3>
+
+            <iframe
+            src="https://www.google.com/maps?q=Myozenji+Temple+Shirakawa-go+Japan&output=embed"
+            loading="lazy">
+            </iframe>
+
+            <a class="map-btn"
+            href="https://www.google.com/maps/dir/?api=1&destination=Myozenji+Temple+Shirakawa-go+Japan"
+            target="_blank">
+            Get Directions
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Shirakawa-go Tourism</p>
+</footer>
+
+</body>
+</html>

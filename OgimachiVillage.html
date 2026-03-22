@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ogimachi Village Tourism</title>
+<style>
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:pink;
+        color:#0f8375;
+    }
+    header{
+        background:url('https://cdn.pixabay.com/photo/2019/09/05/07/23/village-4453338_1280.jpg') center/cover no-repeat;
+        color:rgb(244, 28, 28);
+        text-align:center;
+        padding:80px 20px;
+    }
+    header h1{
+        font-size:48px;
+        margin:0;
+    }
+    nav{
+        background:#6e1a7d;
+        padding:12px;
+        text-align:center;
+    }
+    nav a{
+        color: whitesmoke;
+        margin:0 15px;
+        text-decoration:none;
+        font-weight:bold;
+    }
+    nav a:hover{
+        color:#d35d8a;
+    }
+    section{
+        padding:40px 10%;
+        background:#D6EEF8;
+        margin:20px;
+        border-radius:12px;
+        box-shadow:0 4px 10px rgba(66, 50, 50, 0.1);
+    }
+    h2{
+        color:#822409;
+    }
+    h3{
+        color: lavenderblush;
+    }
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+        gap:20px;
+        margin-top:20px;
+    }
+    .card{
+        background:#e349a0;
+        border-radius:10px;
+        padding:15px;
+        text-align:center;
+        box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card img{
+        width:100%;
+        height:150px;
+        object-fit:cover;
+        border-radius:8px;
+    }
+    footer{
+        background:#7bb2e9;
+        color:rgb(226, 15, 159);
+        text-align:center;
+        padding:20px;
+        margin-top:20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Ogimachi Village</h1>
+    <p>The Heart of Shirakawa-go, Japan</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#places">Places</a>
+    <a href="#food">Food</a>
+    <a href="#shopping">Shopping</a>
+</nav>
+
+<section id="about">
+    <h2>About Ogimachi</h2>
+    <p>
+        Ogimachi is the largest village in Shirakawa-go, famous for its
+        traditional gassho-zukuri farmhouses. The village is a UNESCO World
+        Heritage Site and attracts visitors for its snowy winter scenery,
+        cultural heritage, and peaceful rural atmosphere.
+    </p>
+</section>
+
+<section id="places">
+    <h2>Famous Places</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="Wada House.jpg">
+            <h3>Wada House</h3>
+            <p>Largest traditional farmhouse open as a museum.</p>
+            <a href="http://127.0.0.1:5500/project/WadaHouse.html">Expolre More</a>
+        </div>
+        <div class="card">
+            <img src="Shiroyama Viewpoint.jpg">
+            <h3>Shiroyama Viewpoint</h3>
+            <p>Best panoramic view of Ogimachi village.</p>
+            <a href="http://127.0.0.1:5500/project/ShiroyamaViewpoint.html">Expolre More</a>
+        </div>
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2022/01/24/13/51/temple-6963458_1280.jpg">
+            <h3>Myozenji Temple</h3>
+            <p>Unique temple with a gassho-style roof.</p>
+            <a href="http://127.0.0.1:5500/project/MyozenjiTemple.html">Expolre More</a>
+        </div>
+    </div>
+</section>
+
+<section id="food">
+    <h2>Famous Food</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2019/08/16/00/12/beef-4409138_1280.jpg">
+            <h3>Hida Beef</h3>
+            <p>Premium Japanese beef specialty.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2017/03/02/06/02/sakuramochi-2110491_1280.jpg">
+            <h3>Gohei Mochi</h3>
+            <p>Grilled rice cake with sweet miso sauce.</p>
+        </div>
+        <div class="card">
+            <img src="https://cdn.pixabay.com/photo/2015/10/27/12/19/chopsticks-1008868_1280.jpg">
+            <h3>Soba Noodles</h3>
+            <p>Traditional handmade buckwheat noodles.</p>
+        </div>
+    </div>
+</section>
+
+<section id="shopping">
+    <h2>Shopping</h2>
+    <p>
+        Visitors can buy mini gassho house souvenirs, handmade crafts,
+        local miso products, Japanese sweets, and traditional cloth items.
+        Small family-run shops near the bus terminal are the best places
+        to explore.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Ogimachi Village Tourism Website</p>
+</footer>
+
+</body>
+</html>
